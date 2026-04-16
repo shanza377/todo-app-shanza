@@ -1,3 +1,5 @@
+import { Analytics } from '@vercel/analytics/react';
+
 const todoInput = document.getElementById('todo-input');
 const addBtn = document.getElementById('add-btn');
 const todoList = document.getElementById('todo-list');
@@ -66,3 +68,4 @@ function renderTodos() {
     totalTasks.textContent = todos.length;
     doneTasks.textContent = todos.filter(t => t.completed).length;
 }
+<Analytics/>
